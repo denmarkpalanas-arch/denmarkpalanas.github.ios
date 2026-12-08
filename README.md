@@ -1,192 +1,291 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>I'm Sorry ❤️</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry 🧸🌷</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            background-color: #FAEEE6;
-            overflow: hidden;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        #content {
-            background-color: #FFC0CB;
-            border-radius: 12px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            padding: 30px;
-            text-align: center;
-            width: 80%;
-            max-width: 400px;
-            z-index: 2;
-        }
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #DDEBCF, #A8C99A, #E7F0D9);
+    overflow: hidden;
+}
 
-        h2 {
-            color: #8B3A50;
-        }
+/* Main Card */
+#content {
+    background: #F2F7E9;
+    border: 3px solid #91B681;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(44, 83, 42, 0.2);
+    padding: 30px 20px;
+    text-align: center;
+    width: 90%;
+    max-width: 420px;
+    z-index: 2;
+}
 
-        p {
-            color: #663344;
-            line-height: 1.5;
-        }
+/* Teddy Bear */
+.bear {
+    font-size: 85px;
+    animation: bounce 2s infinite;
+}
 
-        #yesButton, #noButton {
-            font-size: 20px;
-            border-radius: 12px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            transition: 0.3s;
-            padding: 15px;
-            border: none;
-            cursor: pointer;
-            margin: 10px;
-        }
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
 
-        #yesButton {
-            background-color: #4CAF50;
-            color: white;
-        }
+h1 {
+    color: #527D46;
+    font-size: 38px;
+    margin: 10px;
+}
 
-        #noButton {
-            background-color: #f44336;
-            color: white;
-        }
+p {
+    color: #526B4A;
+    line-height: 1.7;
+    font-size: 16px;
+}
 
-        #noButton:disabled {
-            background-color: #ddd;
-            color: #666;
-            box-shadow: none;
-        }
+/* Buttons */
+button {
+    font-family: inherit;
+    font-size: 20px;
+    border-radius: 15px;
+    padding: 13px 25px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
 
-        #yesButton:hover, #noButton:hover {
-            box-shadow: 0 12px 20px rgba(0,0,0,0.24);
-        }
+#yesButton {
+    background: #6FAF69;
+    color: white;
+}
 
-        .heart {
-            position: fixed;
-            top: -100px;
-            width: 50px;
-            height: 50px;
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29.6'><path fill='%23FF0000' d='M16 29.6C-4 17 0 5 7 3c4-1 7 2 9 6 2-4 5-7 9-6 7 2 11 14-9 26z'/></svg>");
-            background-size: contain;
-            background-repeat: no-repeat;
-            animation: fall 4s linear infinite;
-            pointer-events: none;
-            z-index: 1;
-        }
+#noButton {
+    background: #D98282;
+    color: white;
+}
 
-        @keyframes fall {
-            0% {
-                transform: translateY(-100vh) rotate(0deg);
-            }
-            100% {
-                transform: translateY(110vh) rotate(360deg);
-            }
-        }
+button:hover {
+    transform: scale(1.08);
+}
 
-        #message {
-            display: none;
-            margin-top: 20px;
-            font-size: 16px;
-        }
-    </style>
+#message {
+    display: none;
+    color: #527D46;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.small-text {
+    font-size: 13px;
+    color: #829B75;
+}
+
+/* Falling Tulips */
+.tulip {
+    position: fixed;
+    top: -60px;
+    font-size: 30px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* Decorative Flowers */
+.decoration {
+    position: fixed;
+    font-size: 35px;
+    opacity: 0.7;
+    z-index: 0;
+}
+</style>
 </head>
 
 <body>
 
-    <div id="content">
-        <h2 id="question">I'm really sorry. Can you forgive me? 🥺</h2>
+<!-- Background Decorations -->
+<div class="decoration" style="top:5%; left:5%;">🌿</div>
+<div class="decoration" style="top:15%; right:8%;">🌷</div>
+<div class="decoration" style="bottom:8%; left:7%;">🍃</div>
+<div class="decoration" style="bottom:10%; right:6%;">🌼</div>
 
-        <p id="description">
-            I know I made mistakes, and I sincerely regret my actions.
-            I never wanted to hurt you. I hope you can give me a chance
-            to make things right.
-        </p>
+<div id="content">
 
-        <button id="yesButton">YES ❤️</button>
-        <button id="noButton">NO 💔</button>
+    <div class="bear">🧸🌷</div>
 
-        <p id="message"></p>
-    </div>
+    <h1 id="question">I'm Sorry 🥺</h1>
 
-    <script>
-        var noClickCount = 0;
+    <p id="description">
+        I know I made mistakes, and I'm truly sorry.
+        I never intended to hurt you.
+        I hope you know that I genuinely regret my actions.
+    </p>
 
-        document.getElementById('noButton').addEventListener('click', function() {
+    <h3 style="color:#648B55;">
+        Can you forgive me? 🥺
+    </h3>
 
-            noClickCount++;
+    <button id="yesButton">YES 🌷</button>
+    <button id="noButton">NO 💔</button>
 
-            var yesButton = document.getElementById('yesButton');
-            var message = document.getElementById('message');
+    <p id="message"></p>
 
-            if (noClickCount == 1) {
-                yesButton.style.fontSize = '30px';
+    <p class="small-text">
+        A little apology from someone who cares. 🤍
+    </p>
 
-            } else if (noClickCount == 2) {
-                this.style.fontSize = '12px';
-                yesButton.style.fontSize = '40px';
+</div>
 
-            } else if (noClickCount == 3) {
-                yesButton.style.fontSize = '55px';
-                this.style.fontSize = '8px';
+<script>
 
-            } else if (noClickCount >= 4 && noClickCount < 10) {
-                this.style.position = 'fixed';
-                this.style.left = Math.random() * (window.innerWidth - this.offsetWidth) + 'px';
-                this.style.top = Math.random() * (window.innerHeight - this.offsetHeight) + 'px';
+let noClickCount = 0;
 
-            } else if (noClickCount >= 10 && noClickCount < 15) {
-                this.style.position = 'fixed';
-                this.style.left = Math.random() * (window.innerWidth - this.offsetWidth) + 'px';
-                this.style.top = Math.random() * (window.innerHeight - this.offsetHeight) + 'px';
+const yesButton = document.getElementById("yesButton");
+const noButton = document.getElementById("noButton");
+const message = document.getElementById("message");
 
-                message.style.display = 'block';
-                message.innerText = 'Please hear me out. 🥺';
+// NO BUTTON
+noButton.addEventListener("click", function() {
 
-            } else if (noClickCount >= 15) {
-                message.style.display = 'block';
-                message.innerText = 'It's damaged beyond repair. ';
-                this.disabled = true;
-            }
-        });
+    noClickCount++;
 
-        document.getElementById('yesButton').addEventListener('click', function() {
+    if (noClickCount == 1) {
 
-            document.getElementById('question').innerText =
-                'Thank you for hearing me out. ❤️';
+        yesButton.style.fontSize = "30px";
+        message.style.display = "block";
+        message.innerText = "Please? I'm really sorry. 🥺";
 
-            document.getElementById('description').innerText =
-                'I know that saying sorry cannot change what happened. ' +
-                'I just want you to know that I am genuinely sorry. ' +
-                'I acknowledge my mistakes, and I will do my best to learn from them.';
+    } else if (noClickCount == 2) {
 
-            document.getElementById('message').style.display = 'block';
+        yesButton.style.fontSize = "40px";
+        noButton.style.fontSize = "12px";
 
-            document.getElementById('message').innerHTML =
-                '<strong>I hope we can be okay again. Take care always. ❤️</strong>';
+    } else if (noClickCount == 3) {
 
-            document.getElementById('yesButton').style.display = 'none';
-            document.getElementById('noButton').style.display = 'none';
+        yesButton.style.fontSize = "55px";
+        noButton.style.fontSize = "8px";
 
-            for (var i = 0; i < 100; i++) {
-                var heart = document.createElement('div');
+    } else if (noClickCount >= 4 && noClickCount < 15) {
 
-                heart.className = 'heart';
-                heart.style.left = Math.random() * window.innerWidth + 'px';
-                heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
-                heart.style.animationDelay = Math.random() * 2 + 's';
+        noButton.style.position = "fixed";
 
-                document.body.appendChild(heart);
-            }
-        });
-    </script>
+        noButton.style.left =
+        Math.random() * (window.innerWidth - noButton.offsetWidth) + "px";
+
+        noButton.style.top =
+        Math.random() * (window.innerHeight - noButton.offsetHeight) + "px";
+
+        message.innerText = "I understand, but I'm still sorry. 🌷";
+
+    } else {
+
+        // BROKEN NO BUTTON
+        noButton.innerText = "BROKEN 💔";
+        noButton.disabled = true;
+
+        noButton.style.position = "static";
+        noButton.style.background = "#999999";
+        noButton.style.color = "#eeeeee";
+        noButton.style.fontSize = "16px";
+        noButton.style.cursor = "not-allowed";
+        noButton.style.opacity = "0.6";
+        noButton.style.textDecoration = "line-through";
+        noButton.style.transform = "rotate(-5deg)";
+
+        message.style.display = "block";
+        message.innerText =
+        "Oh no! This button can't function anymore. 💔🥺";
+    }
+});
+
+// YES BUTTON
+yesButton.addEventListener("click", function() {
+
+    document.getElementById("question").innerText =
+    "Thank You! 🥺💚";
+
+    document.getElementById("description").innerText =
+    "I know that saying sorry won't change what happened. " +
+    "I sincerely regret my actions. I promise to learn from my mistakes " +
+    "and become a better person.";
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "<strong>I hope we can be okay again. 🌷</strong><br><br>" +
+    "Thank you for hearing me out. " +
+    "Please take care always. 🧸💚";
+
+    yesButton.style.display = "none";
+    noButton.style.display = "none";
+
+    // Falling Tulips
+    for (let i = 0; i < 60; i++) {
+        setTimeout(createTulip, i * 100);
+    }
+
+    // Continuous Tulip Animation
+    setInterval(createTulip, 500);
+
+});
+
+// CREATE FALLING TULIPS
+function createTulip() {
+
+    const tulip = document.createElement("div");
+
+    const flowers = ["🌷", "🌷", "🌷", "🌸"];
+
+    tulip.className = "tulip";
+
+    tulip.innerText =
+    flowers[Math.floor(Math.random() * flowers.length)];
+
+    tulip.style.left = Math.random() * 100 + "vw";
+
+    tulip.style.animationDuration =
+    (Math.random() * 3 + 3) + "s";
+
+    tulip.style.fontSize =
+    (Math.random() * 15 + 20) + "px";
+
+    document.body.appendChild(tulip);
+
+    setTimeout(() => {
+        tulip.remove();
+    }, 7000);
+}
+
+</script>
 
 </body>
 </html>
