@@ -152,7 +152,7 @@
 
             } else if (noClickCount >= 15) {
                 message.style.display = 'block';
-                message.innerText = 'I understand. I will respect your decision. ❤️';
+                message.innerText = 'It's damaged beyond repair. ';
                 this.disabled = true;
             }
         });
